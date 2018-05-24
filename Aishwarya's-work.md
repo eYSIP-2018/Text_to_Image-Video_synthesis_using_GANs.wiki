@@ -1,8 +1,8 @@
-#### Day 1 (25th May)
+#### Day 1 (24th May)
 * 
 * 
 * 
 
-#### Day 2 (26th May)
+#### Day 2 (25th May)
 * 
 * 
