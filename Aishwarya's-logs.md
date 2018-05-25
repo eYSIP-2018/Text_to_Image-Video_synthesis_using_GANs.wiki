@@ -1,6 +1,6 @@
 #### Day 1 (24th May)
 * Learning how GAN works. 
-* Following are refernce links used to learn:
+* Following are reference links:
 1. https://www.youtube.com/watch?v=HN9NRhm9waY1. 
 2. https://www.youtube.com/watch?v=Sw9r8CL98N0&t=257s
 3. https://www.kdnuggets.com/2017/01/generative-adversarial-networks-hot-topic-machine-learning.html
