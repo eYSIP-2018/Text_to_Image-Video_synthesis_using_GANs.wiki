@@ -8,5 +8,7 @@
 
 
 #### Day 2 (25th May)
-* 
-* 
+* Made the first report.
+* Found out about TGAN-C for video generation from caption. 
+(https://arxiv.org/pdf/1804.08264.pdf)
+* Started learning PyTorch
