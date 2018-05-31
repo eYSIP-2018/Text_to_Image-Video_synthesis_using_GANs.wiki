@@ -27,17 +27,28 @@
 
 ---
 ## Day 4 (26th May 2018)
-* 
-* 
+* Went through a few  GAN Tutorials 
+* Went through a few pyTorch Tutorials
+* Looked up DCGAN architecture details
+  - https://medium.com/ai-society/gans-from-scratch-1-a-deep-introduction-with-code-in-pytorch-and-tensorflow cb03cdcdba0f
+  - https://github.com/pytorch/examples/tree/master/dcgan
+  - https://github.com/znxlwm/pytorch-MNIST-CelebA-GAN-DCGAN
+
 
 ---
 ## Day 5 (28th May 2018)
-* 
-* 
+* Programmed the code for DCGAN
+* Trained the DCGAN model
+
 
 ---
 ## Day 6 (29th May 2018)
-* 
-* 
+* committed task 2 with comments
+* discussed task 2 details
+* researched more about text-to-image
+  - https://arxiv.org/abs/1612.04357
+  - https://arxiv.org/abs/1605.05396
+  - https://github.com/reedscot/icml2016
+
 
 ---
