@@ -32,3 +32,6 @@
 * 
 
 ---
+# June 2, 2018
+* https://github.com/aelnouby/Text-to-Image-Synthesis
+for text to image synthesis-- with modifications
