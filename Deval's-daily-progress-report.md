@@ -70,4 +70,8 @@
 * dataset generation script was prepared
   
 ## day 10(6th May 2018)
-* finalized the ppt 
+* finalized the ppt for now
+* removed the last of errors from the model
+
+## day 11(7th May 2018)
+* put the model on training 
