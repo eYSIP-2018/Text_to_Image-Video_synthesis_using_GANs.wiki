@@ -52,3 +52,22 @@
 
 
 ---
+## day 7 (31th May 2018)
+* started work on creating the model 
+* found out about stack GAN 
+* looked up datasets for training our model
+  - https://cocodataset.org
+  - https://github.com/hanzhanggit/StackGAN-Pytorch
+  - https://github.com/aelnouby/Text-to-Image-Synthesis/blob/master/utils.py
+
+## day 8 (1st May 2018)
+* still working on creating the model
+* looking up datasets for text captions 
+  - https://github.com/reedscott/cvpr2016
+  
+## day 9 (2nd May 2018)
+* started work on the progress presentation
+* dataset generation script was prepared
+  
+## day 10(6th May 2018)
+* finalized the ppt 
