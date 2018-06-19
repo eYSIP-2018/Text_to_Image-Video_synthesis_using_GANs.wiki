@@ -35,3 +35,23 @@
 # June 2, 2018
 * https://github.com/aelnouby/Text-to-Image-Synthesis
 for text to image synthesis-- with modifications
+
+# June 19, 2018
+Progress so far,
+* New model for text to image synthesis using stackGAN, trained on MSCoco and flowers and birds dataset.
+    * https://github.com/hanzhanggit/StackGAN-Pytorch : stackGAN code reference
+    * https://arxiv.org/pdf/1612.03242v2.pdf : stackGAN paper
+    * Text embeddings for flowers and birds from : https://github.com/reedscot/cvpr2016 
+      * Installed lua and torch 
+      * Got the text embeddings from lua code from pre-trained model from cvpr2016
+    * Text embeddings for MSCoco dataset from : https://github.com/hanzhanggit/StackGAN-Pytorch
+* Video generation model using temporalGAN: without conditioning 
+    * https://github.com/dandelin/Temporal-GAN-Pytorch : code
+    * https://arxiv.org/pdf/1611.06624.pdf : paper
+* Text embeddings generation : 
+    * Using pre-trained, Facebook's InferSent model.
+    * Gives 4096 dimensional vector as output, to be down-sampled to 1024 first then 128.
+    * Went through skipThought model as well.
+    * Faced problem with pip3 while installing nltk. Kalind sir fixed it.
+    * https://github.com/facebookresearch/InferSent : code    
+
