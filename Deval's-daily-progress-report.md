@@ -60,18 +60,47 @@
   - https://github.com/hanzhanggit/StackGAN-Pytorch
   - https://github.com/aelnouby/Text-to-Image-Synthesis/blob/master/utils.py
 
-## day 8 (1st May 2018)
+## day 8 (1st June 2018)
 * still working on creating the model
 * looking up datasets for text captions 
   - https://github.com/reedscott/cvpr2016
   
-## day 9 (2nd May 2018)
+## day 9 (2nd June 2018)
 * started work on the progress presentation
 * dataset generation script was prepared
   
-## day 10(6th May 2018)
+## day 10(6th June 2018)
 * finalized the ppt for now
-* removed the last of errors from the model
+* removed last of the  errors from the model
 
-## day 11(7th May 2018)
-* put the model on training 
+## day 11(7th June 2018)
+* put the model on training.
+* progress presentation performed.
+
+## day 12(8th June 2018)
+* found out that the training was unsuccessful as the images were very poor quality and the loss curve was flat lining
+* made some improvements to the model.
+
+## day 13(9th June 2018)
+* the training images were yet the same and the loss curve continued to flat line
+* decided to change the model and use stackGAN.
+
+## day 14(11th June 2018)
+* the training had completed and some images were generated from the coco dataset.
+* looking to find appropriate dataset for video generation.
+-- http://www.nada.kth.se/cvap/actions/
+-- http://crcv.ucf.edu/data/UCF101.php
+-- http://www.cs.toronto.edu/~nitish/unsupervised_video/
+
+## day 15(12th june 2018)
+* as per kalind sir's suggestion used the birds/flowers dataset for image generation.
+* prepared the dataloader for birds dataset.
+-- http://www.vision.caltech.edu/visipedia/CUB-200-2011.html
+-- http://www.robots.ox.ac.uk/~vgg/data/flowers/102/
+
+## day 16(13th June 2018)
+* put the flowers model for training.
+* continued work for video dataset and dataloader.
+
+## day 17(14th June 2018)
+* put the birds model on training
