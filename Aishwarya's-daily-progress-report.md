@@ -57,3 +57,6 @@ Progress so far,
     * https://github.com/facebookresearch/InferSent : code 
 * Microsoft dataset(captions) for text to video generation : https://www.microsoft.com/en-us/download/details.aspx?id=52422   
 
+20 June, 2018
+* Made presentation for Friday.
+* Kept Birds dataset for training, stack II gan.
