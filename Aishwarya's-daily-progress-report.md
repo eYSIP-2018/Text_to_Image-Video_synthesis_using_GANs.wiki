@@ -60,3 +60,15 @@ Progress so far,
 20 June, 2018
 * Made presentation for Friday.
 * Kept Birds dataset for training, stack II gan.
+21 June, 2018
+* Presentation preparation
+22 June, 2018
+* Presentation
+23 June, 2018
+* Started to train tgan on moving mnist dataset.
+25 June, 2018
+* Results of tgan not satisfactory.
+* Found a new model, MoCoGAN.
+* MoCoGAN paper: https://arxiv.org/pdf/1707.04993.pdf
+* MoCoGAN code: https://github.com/sergeytulyakov/mocogan
+* training : https://github.com/sergeytulyakov/mocogan/wiki/Training-MoCoGAN
