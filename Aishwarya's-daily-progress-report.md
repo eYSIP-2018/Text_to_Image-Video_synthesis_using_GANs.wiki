@@ -32,11 +32,11 @@
 * 
 
 ---
-# June 2, 2018
+## June 2, 2018
 * https://github.com/aelnouby/Text-to-Image-Synthesis
 for text to image synthesis-- with modifications
 
-# June 19, 2018
+## June 19, 2018
 Progress so far,
 * New model for text to image synthesis using stackGAN, trained on MSCoco and flowers and birds dataset.
     * https://github.com/hanzhanggit/StackGAN-Pytorch : stackGAN code reference
@@ -57,16 +57,16 @@ Progress so far,
     * https://github.com/facebookresearch/InferSent : code 
 * Microsoft dataset(captions) for text to video generation : https://www.microsoft.com/en-us/download/details.aspx?id=52422   
 
-20 June, 2018
+## 20 June, 2018
 * Made presentation for Friday.
 * Kept Birds dataset for training, stack II gan.
-21 June, 2018
+## 21 June, 2018
 * Presentation preparation
-22 June, 2018
+## 22 June, 2018
 * Presentation
-23 June, 2018
+## 23 June, 2018
 * Started to train tgan on moving mnist dataset.
-25 June, 2018
+## 25 June, 2018
 * Results of tgan not satisfactory.
 * Found a new model, MoCoGAN.
 * MoCoGAN paper: https://arxiv.org/pdf/1707.04993.pdf
