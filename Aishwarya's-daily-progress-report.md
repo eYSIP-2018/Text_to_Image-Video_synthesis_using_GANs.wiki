@@ -72,3 +72,9 @@ Progress so far,
 * MoCoGAN paper: https://arxiv.org/pdf/1707.04993.pdf
 * MoCoGAN code: https://github.com/sergeytulyakov/mocogan
 * training : https://github.com/sergeytulyakov/mocogan/wiki/Training-MoCoGAN
+
+## 27 June, 2018
+* Training mocogan on kth dataset
+
+## 29 June, 2018
+* Training mocogan on kth dataset with only videos with static camera.
