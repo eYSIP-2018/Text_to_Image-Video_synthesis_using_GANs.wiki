@@ -37,3 +37,29 @@ After it completes, run `deviceQuery` and `p2pBandwidthLatencyTest`: <br/>
 `$ ./deviceQuery`  <br/>
 Cleanup: if `./deviceQuery` works, remember to `rm` the 4 files (1 downloaded and 3 extracted).  <br/>
  <br/>
+<br/>
+
+## Install cuDNN 7.0 
+Go to the cuDNN [download page](https://developer.nvidia.com/rdp/cudnn-download) (need registration) and select the latest cuDNN 7.0. version made for CUDA 9.0. <br/>
+Download all 3 .deb files:  <br/>
+1 the runtime library,  <br/>
+2 the developer library, and  <br/>
+3 the code samples library for Ubuntu 16.04. <br/>
+In your download folder, install them in the same order: <br/>
+`$ sudo dpkg -i libcudnn7_7.0.5.15–1+cuda9.0_amd64.deb` (the runtime library), <br/>
+`$ sudo dpkg -i libcudnn7-dev_7.0.5.15–1+cuda9.0_amd64.deb` (the developer library), and <br/>
+`$ sudo dpkg -i libcudnn7-doc_7.0.5.15–1+cuda9.0_amd64.deb` (the code samples). <br/>
+Now we can verify the cuDNN installation: <br/>
+Copy the code samples somewhere you have write access: `cp -r /usr/src/cudnn_samples_v7/ ~`. <br/>
+Go to the MNIST example code: `cd ~/cudnn_samples_v7/mnistCUDNN`. <br/>
+Compile the MNIST example: `make clean && make`. <br/>
+Run the MNIST example: `./mnistCUDNN`.  <br/>
+If your installation is successful, you should see `Test passed!` at the end of the output. <br/>
+
+ <br/>Do NOT Install cuda-command-line-tools <br/>
+
+ <br/>Configure the CUDA and cuDNN library paths <br/>
+What you do need to do, however, is exporting environment variables `LD_LIBRARY_PATH` in your `.bashrc` file: <br/>
+`# put the following line in the end or your .bashrc file <br/>
+export LD_LIBRARY_PATH="LD_LIBRARY_PATH=${LD_LIBRARY_PATH:+${LD_LIBRARY_PATH}:}/usr/local/cuda/extras/CUPTI/lib64"` <br/>
+And source it by `source ~/.bashrc`. <br/>
