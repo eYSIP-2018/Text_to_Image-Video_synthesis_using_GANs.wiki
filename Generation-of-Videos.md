@@ -9,7 +9,7 @@
 ## Training 
 * You will find the code for this task in the videogeneration folder 
 * Run the preprocess.py script which will download the dataset and then preprocess it as necessary.
-`Python3 preproces.py`
+`Python3 preprocess.py`
 * Currently the code has been prepared so that its able to preprocess [kth](http://www.nada.kth.se/cvap/actions/) dataset 
 * Go to src/run.sh , in this shell file you can set the neccessary hyper parameters 
 `./run.sh`
