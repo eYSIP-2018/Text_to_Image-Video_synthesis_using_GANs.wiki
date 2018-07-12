@@ -17,5 +17,4 @@
 * The models are saved in `./data/model` directory 
 * The results are stored in  `./data/images` directory
 
-## Testing the Model
 
